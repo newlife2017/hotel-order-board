@@ -4,6 +4,8 @@
 
 <img src="hq.png" alt="总部八笔订单" width="31%"> <img src="store.png" alt="湖畔店三笔订单" width="31%"> <img src="arrivals.png" alt="接单后总部今日到店三笔" width="31%">
 
+[在线演示](https://www.shoubianjiudian.com/tool/hotel-order-board/)
+
 ## 跑一下
 
 在 HBuilderX 中导入含 pages.json 的目录，运行到浏览器。独立示例使用本地数据，不用配置接口。H5 已实测，微信小程序已编译，未做真机联调。
