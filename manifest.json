@@ -1,0 +1,10 @@
+{
+  "name": "多门店酒店订单管理看板",
+  "description": "总部跨店查单，分店处理本店待办",
+  "versionName": "1.0.0",
+  "versionCode": "100",
+  "vueVersion": "3",
+  "uniStatistics": { "enable": false },
+  "mp-weixin": { "usingComponents": true },
+  "h5": { "router": { "mode": "hash" } }
+}

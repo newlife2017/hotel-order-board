@@ -1,0 +1,12 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "多门店酒店订单管理看板",
+        "navigationBarBackgroundColor": "#163c40",
+        "navigationBarTextStyle": "white"
+      }
+    }
+  ]
+}
